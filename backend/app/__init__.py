@@ -1,0 +1,1 @@
+"""Defence AI Assistant backend."""

@@ -1,0 +1,16 @@
+# Tested on Windows 11 (64-bit), Python 3.11.9, AMD Ryzen 5, 8 GB RAM, CPU-only.
+# llama-cpp-python CPU wheels for Windows: https://abetlen.github.io/llama-cpp-python/whl/cpu
+# 0.3.2 is pinned because it installed and ran the local Qwen GGUF model on the
+# tested hardware. 0.3.16 had no prebuilt Windows wheel and failed to build
+# without MSVC/CMake; 0.3.38 installed but crashed with illegal instruction
+# (0xc000001d) on this CPU. Other OS/CPU combinations may need a different wheel.
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+
+fastapi==0.115.6
+uvicorn==0.34.0
+python-multipart==0.0.20
+pymupdf==1.25.5
+python-dotenv==1.0.1
+llama-cpp-python==0.3.2
+pytest==8.3.4
+httpx==0.28.1

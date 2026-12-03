@@ -124,6 +124,25 @@ function Spinner() {
   return <span className="spinner" aria-hidden="true" />;
 }
 
+const IMPORTANT_FACT_PATTERN = /(?:₹\s*[\d,.]+(?:\s*(?:crore|lakh))?|Rs\.?\s*[\d,.]+(?:\s*(?:crore|lakh))?|\b\d{1,2}\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{4}\b|\b\d[\d,]*(?:\.\d+)?\s*(?:%|percent|years?|months?|weeks?|days?|hours?|minutes?|kilomet(?:re|er)s?|metres?|meters?|km|kg|tonnes?|kilowatts?|kilowatt-hours?|hertz|terabytes?|gigabytes?|systems?|units?|vehicles?|batches|copies|operators?|accounts?|mission records|working days|prototypes|instructors|locations|states|sites|line items|interfaces|checks|hours of classroom instruction|hours of practical work|minutes)\b)/gi;
+
+function emphasizeImportantFacts(text) {
+  const parts = [];
+  let lastIndex = 0;
+  for (const match of text.matchAll(IMPORTANT_FACT_PATTERN)) {
+    const start = match.index;
+    if (start > lastIndex) parts.push(text.slice(lastIndex, start));
+    parts.push(
+      <strong className="summary-highlight" key={`${start}-${match[0]}`}>
+        {match[0]}
+      </strong>
+    );
+    lastIndex = start + match[0].length;
+  }
+  if (lastIndex < text.length) parts.push(text.slice(lastIndex));
+  return parts;
+}
+
 function HealthBadge({ state, model }) {
   const labels = {
     checking: "Checking model",
@@ -140,6 +159,27 @@ function HealthBadge({ state, model }) {
           {model.quantization} · {model.parameters}
         </span>
       ) : null}
+    </div>
+  );
+}
+
+function SummaryContent({ text }) {
+  const raw = String(text || "").trim();
+  const points = raw
+    .split(/\r?\n+|\s+(?=(?:[-*•]|\d+[.)])\s)/)
+    .map((line) => line.replace(/^\s*(?:[-*•]|\d+[.)])\s*/, "").trim())
+    .filter(Boolean);
+  const isList = points.length > 1 || /^\s*(?:[-*•]|\d+[.)])\s/.test(raw);
+
+  return (
+    <div className="summary-text">
+      {isList ? (
+        <ul className="summary-points">
+          {points.map((point, index) => <li key={`${index}-${point}`}>{emphasizeImportantFacts(point)}</li>)}
+        </ul>
+      ) : (
+        <p className="summary-paragraph">{emphasizeImportantFacts(raw)}</p>
+      )}
     </div>
   );
 }
@@ -591,7 +631,7 @@ export default function App() {
                       </span>
                     </div>
 
-                    <div className="summary-text">{summary.summary}</div>
+                    <SummaryContent text={summary.summary} />
 
                     {summary.verification.unsupported.length > 0 ? (
                       <div className="callout callout-danger">

@@ -91,10 +91,21 @@ Local model smoke test (loads real GGUF, CPU-only):
 .\.venv\Scripts\python scripts\test_summarize.py
 ```
 
+## Held-out evaluation
+
+The project includes 100 hand-authored synthetic evaluation items: 50 acronym cases and 50 summarisation excerpts. Run the scoring scripts from the repository root:
+
+```powershell
+.\.venv\Scripts\python scripts\evaluate_acronyms.py
+.\.venv\Scripts\python scripts\evaluate_summaries.py
+```
+
+See [data/eval/README.md](data/eval/README.md) for the measured results, failure analysis, dataset provenance, and metric limitations. Detailed per-item reports are written to `data/eval/results/`.
+
 ## Data, licence, and limitations
 
 - **Acronym lexicon**: `data/acronyms/defence_procurement_acronyms.json`, sourced from public DAP 2020 glossary/text where indicated in entries. Unknown/ambiguous terms return `UNKNOWN`.
 - **Model**: Qwen2.5-1.5B-Instruct GGUF, Q4_K_M, Apache-2.0 licence (upstream model). Local file is required; app gives clear error if missing.
 - **OCR**: Not included. Scanned/image PDFs report OCR required.
-- **Evaluation**: Do not claim accuracy/fine-tuning unless real eval scripts are run and results recorded. Test and evaluation datasets should be kept separate.
+- **Evaluation**: The included evaluation set is synthetic and small; its measured results do not establish accuracy on real-world documents. The model was not fine-tuned. Test and evaluation datasets should be kept separate.
 - **Summaries**: Model output is verified by heuristic checks; unsupported sentences may be removed, but this is not a formal proof of factuality.

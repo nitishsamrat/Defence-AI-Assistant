@@ -1,0 +1,128 @@
+{
+  "task": "acronym_expansion",
+  "total": 50,
+  "correct": 35,
+  "accuracy": 0.7,
+  "failures": [
+    {
+      "id": "AC01",
+      "text": "The Acceptance of Necessity (AoN) for the equipment proposal was approved.",
+      "expected_status": "resolved",
+      "expected_meaning": "Acceptance of Necessity",
+      "actual_status": "resolved",
+      "actual_meaning": "The Acceptance of Necessity"
+    },
+    {
+      "id": "AC11",
+      "text": "The Defence Acquisition Council (DAC) considered the procurement proposal.",
+      "expected_status": "resolved",
+      "expected_meaning": "Defence Acquisition Council",
+      "actual_status": "resolved",
+      "actual_meaning": "The Defence Acquisition Council"
+    },
+    {
+      "id": "AC21",
+      "text": "The Technical Evaluation Committee (TEC) assessed each compliant offer.",
+      "expected_status": "resolved",
+      "expected_meaning": "Technical Evaluation Committee",
+      "actual_status": "resolved",
+      "actual_meaning": "The Technical Evaluation Committee"
+    },
+    {
+      "id": "AC22",
+      "text": "The Ministry of Defence (MoD) issued the procurement direction.",
+      "expected_status": "resolved",
+      "expected_meaning": "Ministry of Defence",
+      "actual_status": "resolved",
+      "actual_meaning": "The Ministry of Defence"
+    },
+    {
+      "id": "AC23",
+      "text": "The Government of India (GoI) approved the public procurement policy.",
+      "expected_status": "resolved",
+      "expected_meaning": "Government of India",
+      "actual_status": "resolved",
+      "actual_meaning": "The Government of India"
+    },
+    {
+      "id": "AC25",
+      "text": "The Statement of Case (SoC) was submitted with the procurement proposal.",
+      "expected_status": "resolved",
+      "expected_meaning": "Statement of Case",
+      "actual_status": "resolved",
+      "actual_meaning": "The Statement of Case"
+    },
+    {
+      "id": "AC26",
+      "text": "The Development Agency (DA) will build and test the prototype.",
+      "expected_status": "resolved",
+      "expected_meaning": "Development Agency",
+      "actual_status": "resolved",
+      "actual_meaning": "The Development Agency"
+    },
+    {
+      "id": "AC27",
+      "text": "The Production Agency (PA) will manufacture the approved equipment.",
+      "expected_status": "resolved",
+      "expected_meaning": "Production Agency",
+      "actual_status": "resolved",
+      "actual_meaning": "The Production Agency"
+    },
+    {
+      "id": "AC28",
+      "text": "The Fast Track Procedure (FTP) may be used for the urgent purchase.",
+      "expected_status": "resolved",
+      "expected_meaning": "Fast Track Procedure",
+      "actual_status": "resolved",
+      "actual_meaning": "The Fast Track Procedure"
+    },
+    {
+      "id": "AC31",
+      "text": "The Defence Procurement Board (DPB) reviewed the case file.",
+      "expected_status": "resolved",
+      "expected_meaning": "Defence Procurement Board",
+      "actual_status": "resolved",
+      "actual_meaning": "The Defence Procurement Board"
+    },
+    {
+      "id": "AC32",
+      "text": "The Indian Coast Guard (ICG) requested the additional equipment.",
+      "expected_status": "resolved",
+      "expected_meaning": "Indian Coast Guard",
+      "actual_status": "resolved",
+      "actual_meaning": "The Indian Coast Guard"
+    },
+    {
+      "id": "AC33",
+      "text": "The Pre Contract Integrity Pact (PCIP) was attached to the RFP.",
+      "expected_status": "resolved",
+      "expected_meaning": "Pre Contract Integrity Pact",
+      "actual_status": "resolved",
+      "actual_meaning": "The Pre Contract Integrity Pact"
+    },
+    {
+      "id": "AC35",
+      "text": "The Line Replaceable Unit (LRU) can be replaced during field maintenance.",
+      "expected_status": "resolved",
+      "expected_meaning": "Line Replaceable Unit",
+      "actual_status": "resolved",
+      "actual_meaning": "The Line Replaceable Unit"
+    },
+    {
+      "id": "AC37",
+      "text": "The Engineering Support Package (ESP) covers technical support after delivery.",
+      "expected_status": "resolved",
+      "expected_meaning": "Engineering Support Package",
+      "actual_status": "resolved",
+      "actual_meaning": "The Engineering Support Package"
+    },
+    {
+      "id": "AC38",
+      "text": "An Open Tender Enquiry (OTE) was published for the purchase.",
+      "expected_status": "resolved",
+      "expected_meaning": "Open Tender Enquiry",
+      "actual_status": "resolved",
+      "actual_meaning": "An Open Tender Enquiry"
+    }
+  ]
+}

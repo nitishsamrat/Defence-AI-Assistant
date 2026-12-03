@@ -1,0 +1,856 @@
+{
+  "task": "summarisation_factual_consistency",
+  "dataset_size": 50,
+  "executed": 50,
+  "not_executed": 0,
+  "faithful_summaries": 50,
+  "faithfulness": 1.0,
+  "required_facts_present": 118,
+  "required_facts_total": 124,
+  "fact_recall": 0.9516,
+  "model_was_finetuned": false,
+  "items": [
+    {
+      "id": "SU01",
+      "summary": "- The Northern Signals Unit requests 12 field radios. - The cost for these radios is estimated at Rs 24 crore.",
+      "model_chunk_output": "- The Northern Signals Unit requests 12 field radios.\n- The cost for these radios is estimated at Rs 24 crore.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "12 field radios",
+        "Northern Signals Unit",
+        "Rs 24 crore"
+      ],
+      "facts_present": [
+        "12 field radios",
+        "Northern Signals Unit",
+        "Rs 24 crore"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU02",
+      "summary": "- Delivery period: 18 months from contract signature. - Training required: 40 technicians.",
+      "model_chunk_output": "- Delivery period: 18 months from contract signature.\n- Training required: 40 technicians.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "18 months",
+        "40 technicians"
+      ],
+      "facts_present": [
+        "18 months",
+        "40 technicians"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU03",
+      "summary": "- The vendor must provide a 3-year warranty for the navigation equipment. - The warranty begins after acceptance.",
+      "model_chunk_output": "- The vendor must provide a 3-year warranty for the navigation equipment.\n- The warranty begins after acceptance. [Page 3]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "3-year warranty",
+        "after acceptance"
+      ],
+      "facts_present": [
+        "3-year warranty",
+        "after acceptance"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU04",
+      "summary": "- The committee approved a ceiling of Rs 8.5 crore for 6 portable shelters. - Delivery is required by 30 September 2027.",
+      "model_chunk_output": "- The committee approved a ceiling of Rs 8.5 crore for 6 portable shelters.\n- Delivery is required by 30 September 2027.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "Rs 8.5 crore",
+        "6 portable shelters",
+        "30 September 2027"
+      ],
+      "facts_present": [
+        "Rs 8.5 crore",
+        "6 portable shelters",
+        "30 September 2027"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU05",
+      "summary": "- 72-hour field trial at the western test range. - 2 prototypes provided by the supplier.",
+      "model_chunk_output": "- 72-hour field trial at the western test range.\n- 2 prototypes provided by the supplier.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "72-hour field trial",
+        "western test range",
+        "2 prototypes"
+      ],
+      "facts_present": [
+        "72-hour field trial",
+        "western test range",
+        "2 prototypes"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU06",
+      "summary": "- 25 line-replaceable units are covered by the spares package. - The support period for the package is 5 years.",
+      "model_chunk_output": "- 25 line-replaceable units are covered by the spares package.\n- The support period for the package is 5 years.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "25 line-replaceable units",
+        "5 years"
+      ],
+      "facts_present": [
+        "25 line-replaceable units",
+        "5 years"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU07",
+      "summary": "- The system must operate within an ambient temperature range of -10 to 45 degrees Celsius. - The system is required to store 500 mission records.",
+      "model_chunk_output": "- The system must operate within an ambient temperature range of -10 to 45 degrees Celsius.\n- The system is required to store 500 mission records. [Page 7]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "minus 10 to 45 degrees Celsius",
+        "500 mission records"
+      ],
+      "facts_present": [
+        "500 mission records"
+      ],
+      "fact_recall": 0.5
+    },
+    {
+      "id": "SU08",
+      "summary": "- 3 compliant bids were received. - The lowest evaluated bid was Rs 17 crore.",
+      "model_chunk_output": "- 3 compliant bids were received.\n- The lowest evaluated bid was Rs 17 crore. [Page 8]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "3 compliant bids",
+        "Rs 17 crore"
+      ],
+      "facts_present": [
+        "3 compliant bids",
+        "Rs 17 crore"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU09",
+      "summary": "- The maintenance centre will be situated in Pune. - It must commence operations within 90 days of delivery.",
+      "model_chunk_output": "- The maintenance centre will be situated in Pune.\n- It must commence operations within 90 days of delivery.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "Pune",
+        "within 90 days of delivery"
+      ],
+      "facts_present": [
+        "Pune",
+        "within 90 days of delivery"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU10",
+      "summary": "- 4 training simulators for the Aircrew Training School are being purchased. - Installation of these simulators is scheduled for January 2028.",
+      "model_chunk_output": "- 4 training simulators for the Aircrew Training School are being purchased.\n- Installation of these simulators is scheduled for January 2028.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "4 training simulators",
+        "Aircrew Training School",
+        "January 2028"
+      ],
+      "facts_present": [
+        "4 training simulators",
+        "Aircrew Training School",
+        "January 2028"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU11",
+      "summary": "- Supplier will deliver 200 rugged tablets in two batches of 100. - First batch is due in April 2027.",
+      "model_chunk_output": "- Supplier will deliver 200 rugged tablets in two batches of 100.\n- First batch is due in April 2027.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "200 rugged tablets",
+        "two batches of 100",
+        "April 2027"
+      ],
+      "facts_present": [
+        "200 rugged tablets",
+        "two batches of 100",
+        "April 2027"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU12",
+      "summary": "- The device must have a minimum battery life of 14 hours. - The device's weight should not exceed 1.8 kg.",
+      "model_chunk_output": "- The device must have a minimum battery life of 14 hours.\n- The device's weight should not exceed 1.8 kg.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "14 hours",
+        "1.8 kg"
+      ],
+      "facts_present": [
+        "14 hours",
+        "1.8 kg"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU13",
+      "summary": "- The pilot will cover 3 depots in Gujarat. - The pilot period is 6 months.",
+      "model_chunk_output": "- The pilot will cover 3 depots in Gujarat.\n- The pilot period is 6 months.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "3 depots in Gujarat",
+        "6 months"
+      ],
+      "facts_present": [
+        "3 depots in Gujarat",
+        "6 months"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU14",
+      "summary": "- The estimated annual maintenance charge is Rs 42 lakh. - This charge applies from the second year of service.",
+      "model_chunk_output": "- The estimated annual maintenance charge is Rs 42 lakh.\n- This charge applies from the second year of service.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "Rs 42 lakh",
+        "second year of service"
+      ],
+      "facts_present": [
+        "Rs 42 lakh",
+        "second year of service"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU15",
+      "summary": "- 18 instructors will be trained at the designated facility in Hyderabad. - The training course will last 10 working days.",
+      "model_chunk_output": "- 18 instructors will be trained at the designated facility in Hyderabad.\n- The training course will last 10 working days.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "18 instructors",
+        "Hyderabad",
+        "10 working days"
+      ],
+      "facts_present": [
+        "18 instructors",
+        "Hyderabad",
+        "10 working days"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU16",
+      "summary": "- The acceptance test requires operation at 2,500 metres above sea level. - The test duration is 8 hours.",
+      "model_chunk_output": "- The acceptance test requires operation at 2,500 metres above sea level.\n- The test duration is 8 hours.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "2,500 metres above sea level",
+        "8 hours"
+      ],
+      "facts_present": [
+        "2,500 metres above sea level",
+        "8 hours"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU17",
+      "summary": "- Option allows for an additional 15% of original quantity. - Option can be exercised within 12 months.",
+      "model_chunk_output": "- Option allows for an additional 15% of original quantity.\n- Option can be exercised within 12 months. [Page 17]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "15 percent",
+        "within 12 months"
+      ],
+      "facts_present": [
+        "within 12 months"
+      ],
+      "fact_recall": 0.5
+    },
+    {
+      "id": "SU18",
+      "summary": "- 30 encrypted handheld units are procured. - Each unit supports 2 network profiles.",
+      "model_chunk_output": "- 30 encrypted handheld units are procured.\n- Each unit supports 2 network profiles. [Page 18]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "30 encrypted handheld units",
+        "2 network profiles"
+      ],
+      "facts_present": [
+        "30 encrypted handheld units",
+        "2 network profiles"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU19",
+      "summary": "- The review board will meet in New Delhi on 14 February 2027. - The secretariat will circulate the agenda 7 days earlier.",
+      "model_chunk_output": "- The review board will meet in New Delhi on 14 February 2027.\n- The secretariat will circulate the agenda 7 days earlier.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "New Delhi",
+        "14 February 2027",
+        "7 days earlier"
+      ],
+      "facts_present": [
+        "New Delhi",
+        "14 February 2027",
+        "7 days earlier"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU20",
+      "summary": "- 9 mobile workshops with a 4-tonne payload. - Diesel fuel requirement for the vehicle.",
+      "model_chunk_output": "- 9 mobile workshops with a 4-tonne payload.\n- Diesel fuel requirement for the vehicle.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "9 mobile workshops",
+        "4-tonne payload",
+        "diesel fuel"
+      ],
+      "facts_present": [
+        "9 mobile workshops",
+        "4-tonne payload",
+        "diesel fuel"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU21",
+      "summary": "- Rs 3.2 crore is allocated for software integration. - Integration must pass 12 interface tests.",
+      "model_chunk_output": "- Rs 3.2 crore is allocated for software integration.\n- Integration must pass 12 interface tests.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "Rs 3.2 crore",
+        "12 interface tests"
+      ],
+      "facts_present": [
+        "Rs 3.2 crore",
+        "12 interface tests"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU22",
+      "summary": "- Supplier will provide 60 days of on-site support after commissioning at 2 locations. - Support will be available at 2 locations.",
+      "model_chunk_output": "- Supplier will provide 60 days of on-site support after commissioning at 2 locations.\n- Support will be available at 2 locations.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "60 days",
+        "after commissioning",
+        "2 locations"
+      ],
+      "facts_present": [
+        "60 days",
+        "after commissioning",
+        "2 locations"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU23",
+      "summary": "- The tender for defense procurement closes on 6 May 2027 at 1500 hours. - Bids must remain valid for 120 days after the tender closes.",
+      "model_chunk_output": "- The tender for defense procurement closes on 6 May 2027 at 1500 hours.\n- Bids must remain valid for 120 days after the tender closes.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "1500 hours",
+        "6 May 2027",
+        "120 days"
+      ],
+      "facts_present": [
+        "1500 hours",
+        "6 May 2027",
+        "120 days"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU24",
+      "summary": "- 5 power converters rated at 20 kilowatts each, operating at 50 hertz. - 20 kilowatt power converters, 5 in total, at 50 hertz frequency. - 5 power converters, each rated at 20 kilowatts, at 50 hertz frequency.",
+      "model_chunk_output": "- 5 power converters rated at 20 kilowatts each, operating at 50 hertz.\n- 20 kilowatt power converters, 5 in total, at 50 hertz frequency.\n- 5 power converters, each rated at 20 kilowatts, at 50 hertz frequency.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "5 power converters",
+        "20 kilowatts each",
+        "50 hertz"
+      ],
+      "facts_present": [
+        "5 power converters",
+        "20 kilowatts each",
+        "50 hertz"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU25",
+      "summary": "- The depot inventory will hold 320 spare components. - The target fill rate for the inventory is 92 percent.",
+      "model_chunk_output": "- The depot inventory will hold 320 spare components.\n- The target fill rate for the inventory is 92 percent.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "320 spare components",
+        "92 percent"
+      ],
+      "facts_present": [
+        "320 spare components",
+        "92 percent"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU26",
+      "summary": "- The technical team identified 4 open interface issues. - The vendor must close these issues by 20 June 2027.",
+      "model_chunk_output": "- The technical team identified 4 open interface issues.\n- The vendor must close these issues by 20 June 2027.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "4 open interface issues",
+        "20 June 2027"
+      ],
+      "facts_present": [
+        "4 open interface issues",
+        "20 June 2027"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU27",
+      "summary": "- 16 optical sensors with a detection range of 4 kilometres. - 8 vehicles will be equipped with these sensors.",
+      "model_chunk_output": "- 16 optical sensors with a detection range of 4 kilometres.\n- 8 vehicles will be equipped with these sensors. [Page 27]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "16 optical sensors",
+        "4 kilometres",
+        "8 vehicles"
+      ],
+      "facts_present": [
+        "16 optical sensors",
+        "4 kilometres",
+        "8 vehicles"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU28",
+      "summary": "- Rs 65 lakh is reserved for initial user training. - Training will be delivered in 5 batches.",
+      "model_chunk_output": "- Rs 65 lakh is reserved for initial user training.\n- Training will be delivered in 5 batches. [Page 28]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "Rs 65 lakh",
+        "5 batches"
+      ],
+      "facts_present": [
+        "Rs 65 lakh",
+        "5 batches"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU29",
+      "summary": "- The equipment has a service life of 12 years. - The manufacturer will provide technical support for 7 years.",
+      "model_chunk_output": "- The equipment has a service life of 12 years.\n- The manufacturer will provide technical support for 7 years. [Page 29]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "12 years",
+        "7 years"
+      ],
+      "facts_present": [
+        "12 years",
+        "7 years"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU30",
+      "summary": "- The unit requires 48 compact generators rated at 5 kilovolt-amperes. - Delivery must be completed within 16 weeks.",
+      "model_chunk_output": "- The unit requires 48 compact generators rated at 5 kilovolt-amperes.\n- Delivery must be completed within 16 weeks.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "48 compact generators",
+        "5 kilovolt-amperes",
+        "16 weeks"
+      ],
+      "facts_present": [
+        "48 compact generators",
+        "5 kilovolt-amperes",
+        "16 weeks"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU31",
+      "summary": "- 22 acceptance checks are included in the test plan. - All checks must be conducted at the buyer's facility in Kochi.",
+      "model_chunk_output": "- 22 acceptance checks are included in the test plan.\n- All checks must be conducted at the buyer's facility in Kochi. [Page 31]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "22 acceptance checks",
+        "Kochi"
+      ],
+      "facts_present": [
+        "22 acceptance checks",
+        "Kochi"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU32",
+      "summary": "- The estimated project cost is Rs 11 crore excluding taxes. - The proposed quantity is 7 systems.",
+      "model_chunk_output": "- The estimated project cost is Rs 11 crore excluding taxes.\n- The proposed quantity is 7 systems.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "Rs 11 crore excluding taxes",
+        "7 systems"
+      ],
+      "facts_present": [
+        "Rs 11 crore excluding taxes",
+        "7 systems"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU33",
+      "summary": "- The training package consists of 24 hours of classroom instruction and 16 hours of practical work. - It is designed for 12 operators. - The training package is intended for 12 operators.",
+      "model_chunk_output": "- The training package consists of 24 hours of classroom instruction and 16 hours of practical work.\n- It is designed for 12 operators.\n- The training package is intended for 12 operators. [Page 33]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "24 hours of classroom instruction",
+        "16 hours of practical work",
+        "12 operators"
+      ],
+      "facts_present": [
+        "24 hours of classroom instruction",
+        "16 hours of practical work",
+        "12 operators"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU34",
+      "summary": "- The communications unit must retain logs for 180 days. - The storage capacity for the communications unit shall be at least 2 terabytes.",
+      "model_chunk_output": "- The communications unit must retain logs for 180 days.\n- The storage capacity for the communications unit shall be at least 2 terabytes. [Page 34]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "180 days",
+        "2 terabytes"
+      ],
+      "facts_present": [
+        "180 days",
+        "2 terabytes"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU35",
+      "summary": "- 10 systems assigned to the eastern region. - 14 systems assigned to the central region. - Total quantity: 24 systems.",
+      "model_chunk_output": "- 10 systems assigned to the eastern region.\n- 14 systems assigned to the central region.\n- Total quantity: 24 systems.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "10 systems to the eastern region",
+        "14 systems to the central region",
+        "24 systems"
+      ],
+      "facts_present": [
+        "24 systems"
+      ],
+      "fact_recall": 0.3333333333333333
+    },
+    {
+      "id": "SU36",
+      "summary": "- Rs 76 lakh was quoted for the calibration package. - Calibration is needed every 2 years.",
+      "model_chunk_output": "- Rs 76 lakh was quoted for the calibration package.\n- Calibration is needed every 2 years.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "Rs 76 lakh",
+        "once every 2 years"
+      ],
+      "facts_present": [
+        "Rs 76 lakh"
+      ],
+      "fact_recall": 0.5
+    },
+    {
+      "id": "SU37",
+      "summary": "- The equipment must function for 30 minutes after loss of external power. - The backup battery recharge time is 4 hours.",
+      "model_chunk_output": "- The equipment must function for 30 minutes after loss of external power.\n- The backup battery recharge time is 4 hours. [Page 37]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "30 minutes",
+        "loss of external power",
+        "4 hours"
+      ],
+      "facts_present": [
+        "30 minutes",
+        "loss of external power",
+        "4 hours"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU38",
+      "summary": "- 3 documentation sets in English are required. - Each set must contain 2 printed copies.",
+      "model_chunk_output": "- 3 documentation sets in English are required.\n- Each set must contain 2 printed copies. [Page 38]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "3 documentation sets",
+        "in English",
+        "2 printed copies"
+      ],
+      "facts_present": [
+        "3 documentation sets",
+        "in English",
+        "2 printed copies"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU39",
+      "summary": "- The delivery schedule includes 4 milestones over 15 months. - The first milestone is factory acceptance.",
+      "model_chunk_output": "- The delivery schedule includes 4 milestones over 15 months.\n- The first milestone is factory acceptance.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "4 milestones",
+        "15 months",
+        "factory acceptance"
+      ],
+      "facts_present": [
+        "4 milestones",
+        "15 months",
+        "factory acceptance"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU40",
+      "summary": "- The radar has a 360-degree azimuth coverage. - The radar's instrumented range is 80 kilometres.",
+      "model_chunk_output": "- The radar has a 360-degree azimuth coverage.\n- The radar's instrumented range is 80 kilometres. [Page 40]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "360-degree azimuth",
+        "80 kilometres"
+      ],
+      "facts_present": [
+        "360-degree azimuth",
+        "80 kilometres"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU41",
+      "summary": "- The committee requested a revised cost breakdown by 5 August 2027. - The revision must separate equipment and support costs.",
+      "model_chunk_output": "- The committee requested a revised cost breakdown by 5 August 2027.\n- The revision must separate equipment and support costs. [Page 41]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "5 August 2027",
+        "equipment and support costs"
+      ],
+      "facts_present": [
+        "5 August 2027",
+        "equipment and support costs"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU42",
+      "summary": "- 2 years of cloud-free offline software updates are included. - Updates will be provided on removable media.",
+      "model_chunk_output": "- 2 years of cloud-free offline software updates are included.\n- Updates will be provided on removable media. [Page 42]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "2 years",
+        "offline software updates",
+        "removable media"
+      ],
+      "facts_present": [
+        "2 years",
+        "offline software updates",
+        "removable media"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU43",
+      "summary": "- Survey covers 11 maintenance sites across 4 states. - Field work scheduled for November 2027.",
+      "model_chunk_output": "- Survey covers 11 maintenance sites across 4 states.\n- Field work scheduled for November 2027.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "11 maintenance sites",
+        "4 states",
+        "November 2027"
+      ],
+      "facts_present": [
+        "11 maintenance sites",
+        "4 states",
+        "November 2027"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU44",
+      "summary": "- The buyer requested a 10 percent performance security. - The security will remain valid until 90 days after delivery.",
+      "model_chunk_output": "- The buyer requested a 10 percent performance security.\n- The security will remain valid until 90 days after delivery. [Page 44]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "10 percent performance security",
+        "90 days after delivery"
+      ],
+      "facts_present": [
+        "10 percent performance security",
+        "90 days after delivery"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU45",
+      "summary": "- The power unit weighs 32 kg and measures 60 cm by 40 cm. - It is rated at 3 kilowatts.",
+      "model_chunk_output": "- The power unit weighs 32 kg and measures 60 cm by 40 cm.\n- It is rated at 3 kilowatts. [Page 45]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "32 kg",
+        "60 centimetres by 40 centimetres",
+        "3 kilowatts"
+      ],
+      "facts_present": [
+        "32 kg",
+        "3 kilowatts"
+      ],
+      "fact_recall": 0.6666666666666666
+    },
+    {
+      "id": "SU46",
+      "summary": "- 6 vehicles and 2 control stations are part of the trial group. - The trial is scheduled to last 21 days.",
+      "model_chunk_output": "- 6 vehicles and 2 control stations are part of the trial group.\n- The trial is scheduled to last 21 days.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "6 vehicles",
+        "2 control stations",
+        "21 days"
+      ],
+      "facts_present": [
+        "6 vehicles",
+        "2 control stations",
+        "21 days"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU47",
+      "summary": "- The spare parts list contains 75 line items. - The initial stock value is estimated at Rs 28 lakh.",
+      "model_chunk_output": "- The spare parts list contains 75 line items.\n- The initial stock value is estimated at Rs 28 lakh.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "75 line items",
+        "Rs 28 lakh"
+      ],
+      "facts_present": [
+        "75 line items",
+        "Rs 28 lakh"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU48",
+      "summary": "- The system must support 4 operator accounts simultaneously. - The response time must be below 2 seconds.",
+      "model_chunk_output": "- The system must support 4 operator accounts simultaneously.\n- The response time must be below 2 seconds. [Page 48]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "4 operator accounts",
+        "below 2 seconds"
+      ],
+      "facts_present": [
+        "4 operator accounts",
+        "below 2 seconds"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU49",
+      "summary": "- 14 units will be inspected at the Chennai facility. - Inspection must be completed within 5 working days.",
+      "model_chunk_output": "- 14 units will be inspected at the Chennai facility.\n- Inspection must be completed within 5 working days.",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "14 units",
+        "Chennai facility",
+        "5 working days"
+      ],
+      "facts_present": [
+        "14 units",
+        "Chennai facility",
+        "5 working days"
+      ],
+      "fact_recall": 1.0
+    },
+    {
+      "id": "SU50",
+      "summary": "- Approval for a pilot quantity of 3 units with a total value of Rs 1.6 crore. - Expansion requires a separate review.",
+      "model_chunk_output": "- Approval for a pilot quantity of 3 units with a total value of Rs 1.6 crore.\n- Expansion requires a separate review. [Page 50]",
+      "faithful": true,
+      "unsupported": [],
+      "required_facts": [
+        "3 units",
+        "Rs 1.6 crore",
+        "separate review"
+      ],
+      "facts_present": [
+        "3 units",
+        "Rs 1.6 crore",
+        "separate review"
+      ],
+      "fact_recall": 1.0
+    }
+  ]
+}
